@@ -1,0 +1,38 @@
+[
+  {
+    "id": "inq_1773611705508_ckitoo",
+    "name": "Test Customer",
+    "email": "test@example.com",
+    "phone": "+91 99999 99999",
+    "interest": "accessories",
+    "message": "I'm interested in the Golden Hour Earrings. Do you have them in silver?",
+    "submittedAt": "2026-03-15T21:55:05.508Z"
+  },
+  {
+    "id": "inq_1773611764163_bv8cmd",
+    "name": "Test Customer",
+    "email": "test@example.com",
+    "phone": "+91 99999 99999",
+    "interest": "accessories",
+    "message": "I'm interested in the Golden Hour Earrings. Do you have them in silver?",
+    "submittedAt": "2026-03-15T21:56:04.163Z"
+  },
+  {
+    "id": "inq_1773612238891_ag9lnl",
+    "name": "Test Customer",
+    "email": "test@example.com",
+    "phone": "+91 99999 99999",
+    "interest": "tops",
+    "message": "fdsfzh",
+    "submittedAt": "2026-03-15T22:03:58.891Z"
+  },
+  {
+    "id": "inq_1773612284146_ixxbib",
+    "name": "fghj",
+    "email": "test@example.com",
+    "phone": "+91 99999 99999",
+    "interest": "custom",
+    "message": "fghjfghjfghjfgjfgj",
+    "submittedAt": "2026-03-15T22:04:44.146Z"
+  }
+]
